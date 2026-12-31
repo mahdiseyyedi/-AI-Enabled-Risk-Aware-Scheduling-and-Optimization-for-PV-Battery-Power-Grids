@@ -1,0 +1,10 @@
+Scenario,Budget Cap,Makespan,Total Cost,Emissions,Extra Crew,Accelerated Tasks
+No AI,325,29,325,0,True,"B,F,G,H"
+No AI,315,30,315,15,True,"B,F,G"
+No AI,305,31,305,30,True,"F,G,H"
+No AI,285,32,285,45,False,"B,D,F,H"
+No AI,275,33,275,60,False,"B,D,F"
+No AI,245,34,245,75,False,"B,H"
+No AI,235,35,235,90,False,B
+No AI,225,36,225,105,False,H
+No AI,215,37,215,120,False,

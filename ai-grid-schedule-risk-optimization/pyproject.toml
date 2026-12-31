@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-grid-schedule-risk"
+version = "1.0.0"
+description = "CPM, Monte Carlo PRA, and Z3 optimization for AI-enabled PV-battery grid projects"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Seyed Mahdi Seyedishandiz"}]
+license = {text = "MIT"}
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "matplotlib>=3.7",
+  "networkx>=3.1",
+  "plotly>=5.18",
+  "z3-solver>=4.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5", "jupyter>=1.0", "nbformat>=5.9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

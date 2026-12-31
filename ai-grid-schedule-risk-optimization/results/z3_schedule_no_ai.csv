@@ -1,0 +1,9 @@
+Task,Start,Duration,End,Accelerated
+A,0,6,6,False
+B,6,6,12,True
+C,12,8,20,False
+F,12,5,17,True
+G,17,8,25,False
+D,20,5,25,True
+H,25,5,30,True
+I,30,2,32,False

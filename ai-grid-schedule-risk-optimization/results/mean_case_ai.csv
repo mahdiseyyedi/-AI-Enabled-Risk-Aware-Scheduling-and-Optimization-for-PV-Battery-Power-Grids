@@ -1,0 +1,9 @@
+Task,Duration,ES,EF,LS,LF,Float,Critical
+A,6,0,6,0,6,0,True
+B,7,6,13,6,13,0,True
+C,7,6,13,6,13,0,True
+E,5,13,18,13,18,0,True
+F,5,18,23,18,23,0,True
+G,6,23,29,23,29,0,True
+H,5,18,23,22,27,4,False
+I,2,23,25,27,29,4,False

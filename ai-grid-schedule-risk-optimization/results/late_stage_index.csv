@@ -1,0 +1,3 @@
+Scenario,Expected Critical Late Tasks per Run,Index x100
+No AI,1.9828,198.28
+With AI,1.0576,105.76
